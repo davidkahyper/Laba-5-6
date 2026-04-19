@@ -1,1 +1,136 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <title>CSS. Язык стилей</title>
+    <link href="../bootstrap/css/bootstrap.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar bg-body-secondary">
+      <div class="container-md justify-content-start">
+        <a class="navbar-brand" href="../index.html">Главная страница</a>
+        <a class="navbar-brand" href="../languages.html">Список ЯП</a>
+      </div>
+    </nav>
+
+    <div class="container-md">
+      <div class="row">
+        <h1 class="display-5 text-center fw-semibold py-3">
+          Язык стилей CSS
+        </h1>
+        <div class="col">
+          <h2>Краткое описание</h2>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatem
+            assumenda, ipsa vitae odit, deserunt eaque atque eius, commodi autem
+            ullam amet corporis. Consequuntur, optio! Voluptate eaque sint sed
+            quam temporibus!
+          </p>
+        </div>
+        </div>
+        <div class="row">
+          <div class="col">
+            <h2>Пример исходного кода</h2>
+            <code>
+              <pre>
+/* Кнопка логина + темный режим */
+.login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    column-gap: 12px;
+}
+
+.theme-change {
+    background-color: rgb(54, 54, 54);
+}
+
+.login-button {
+    background-color: #5e35b1;
+}
+
+.login-text {
+    font-size: 22px;
+    color: white;
+}
+
+
+
+
+
+/* Главная страница */
+.section-div {
+    border-radius: 14px;
+    margin-top: 20px;
+    margin-left: 70px;
+    margin-right: 60px;
+    
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    background-color: #1c1c1c;
+
+}
+
+.title-name {
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.title-type {
+    font-size: 18px;
+    color: rgba(235, 235, 245, .5)
+}
+
+.section-name-text {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+
+
+/* Новинки */
+.posters-div {
+    display: flex;   
+    column-gap: 20px;
+}
+
+.poster-div {
+    display: flex;
+    flex-direction: column;
+    width: 170px;
+    
+    cursor:pointer;
+}
+
+.poster-image {
+    height: 240px;
+    border-radius: 10px;
+}
+
+.poster-text {
+
+}        </pre
+              >
+            </code>
+          </div>
+        </div>
+        <div class="row">
+          <h2>Вернуться к выбору списка языков</h2>
+          <div class="col justify-content-between align-items-center d-flex py-2">
+            <a class="btn btn-primary" href="../languages.html">Вернуться</a>
+            <a href="../languages.html">Вернуться</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

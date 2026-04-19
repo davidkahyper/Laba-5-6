@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>C#. Объектно-ориентированный ЯП</title>
+    <link href="../bootstrap/css/bootstrap.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar bg-body-secondary">
+      <div class="container-md justify-content-start">
+        <a class="navbar-brand" href="../index.html">Главная страница</a>
+        <a class="navbar-brand" href="../languages.html">Список ЯП</a>
+      </div>
+    </nav>
+
+    <div class="container-md">
+      <div class="row">
+        <h1 class="display-5 text-center fw-semibold py-3">
+          Язык программирования C#
+        </h1>
+        <div class="col">
+          <h2>Краткое описание</h2>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatem
+            assumenda, ipsa vitae odit, deserunt eaque atque eius, commodi autem
+            ullam amet corporis. Consequuntur, optio! Voluptate eaque sint sed
+            quam temporibus!
+          </p>
+        </div>
+        </div>
+        <div class="row">
+          <div class="col">
+            <h2>Пример исходного кода</h2>
+            <code>
+              <pre>
+using System;
+namespace ProjectForTesting
+{
+    public static class Program
+    {
+        delegate void Function();
+        delegate void Function2(int x, int y);
+        
+        public static void Main(string[] args)
+        {
+            DelegateClass n, m;
+            
+            n = new DelegateClass(5, 8);
+            m = new DelegateClass(100, 200);
+
+            // Function delegateTest;
+            // delegateTest = n.DisplayVariables;
+            // delegateTest();
+            //
+            // delegateTest = m.DisplayVariables;
+            // delegateTest();
+
+            // delegateTest = n.DisplayVariables;
+            // delegateTest += m.DisplayVariables;
+            // delegateTest += n.DisplayVariables;
+            // delegateTest += m.DisplayVariables;
+            // delegateTest -= n.DisplayVariables;
+            // delegateTest -= n.DisplayVariables;
+            // delegateTest -= n.DisplayVariables;
+            // delegateTest();
+            
+            Function2 delegateTest;
+            delegateTest = n.SumVariables;
+            delegateTest += m.SumVariables;
+            delegateTest += n.SumVariables;
+            delegateTest += m.SumVariables;
+            delegateTest(200, 300);
+        }
+    }
+
+    public class DelegateClass
+    {
+        private int a, b;
+        
+        
+        public DelegateClass(int a, int b)
+        {
+            this.a = a;
+            this.b = b;
+        }
+
+        public void DisplayVariables()
+        {
+            Console.WriteLine($"{a} {b}");
+        }
+        
+        public void SumVariables(int x, int y)
+        {
+            Console.WriteLine($"{x} + {y} = {x + y}");
+        }
+    }
+}          </pre
+              >
+            </code>
+          </div>
+        </div>
+        <div class="row">
+          <h2>Вернуться к выбору списка языков</h2>
+          <div class="col justify-content-between align-items-center d-flex py-2">
+            <a class="btn btn-primary" href="../languages.html">Вернуться</a>
+            <a href="../languages.html">Вернуться</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

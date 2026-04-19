@@ -1,9 +1,52 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Главная страница</title>
+    <link href="bootstrap/css/bootstrap.css" rel="stylesheet" />
   </head>
-  <body></body>
+  <body>
+    <nav class="navbar bg-body-secondary">
+      <div class="container-md justify-content-start">
+        <a class="navbar-brand" href="index.html">Главная страница</a>
+        <a class="navbar-brand" href="languages.html">Список ЯП</a>
+      </div>
+    </nav>
+
+    <div class="container-md px-4 py-3">
+      <div class="row py-2">
+        <div class="col">
+          <h1 class="display-5 text-center fw-semibold pb-3">
+            Что нужно сделать?
+          </h1>
+          <p>
+            Необходимо научиться пользоваться фреймворком Bootstrap для
+            ускорения разработки. Он позволяет создавать адаптивные страницы
+            благодаря многим встроенным классам. Для расположения элементов, он
+            использует систему сеток (grid-layout). Компоненты,
+            частовстречащиеся на всех сайтах, например, навигационное меню
+            (navbar), аккордион, кнопки и т.д. можно создавать очень быстро.
+          </p>
+        </div>
+      </div>
+
+      <div class="row align-items-center">
+        <div class="col-md-7">
+          <p>Помимо этого, надо реализовать следующую структуру:</p>
+        </div>
+        <div class="col-md-5">
+          <img class="img-fluid" src="images/структура.png" alt="" />
+          <!-- <h2>Языки программирования курса</h2> -->
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="d-grid p-3">
+          <a href="languages.html" class="btn btn-primary">Перейти</a>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
